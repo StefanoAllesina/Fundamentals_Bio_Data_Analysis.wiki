@@ -74,3 +74,9 @@
 1. Applications to biological data
    * map of Europe from SNPs
    * MDS to find coordinates
+
+# Notes
+
+- let's create two Rmd files for each week: `lecture.Rmd` containing the lecture material for the Wed class, and `lab.Rmd` containing the notes for the Fri class
+- let's try to download data directly from the internet, because it's a cool feature, and so that the repo doesn't blowup. We can use `tinyurl` or similar service to make the URLs easy to type.
+- let's keep a list of libraries that need to be installed in the `README.md`

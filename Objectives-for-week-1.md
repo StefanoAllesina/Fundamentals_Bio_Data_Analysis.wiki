@@ -16,7 +16,7 @@ Lesson: define the state space carefully and remember what is given and what is 
 # Friday: Visualizing data in ggplot2 (SA)
 
 * why tidyverse? organization of data and the meaning of "tidy"
-* reading data into R into tibbles
+* reading data into tibbles
 * making barplots and histograms
 * making scatterplots for two variable data sets
 * making boxplots/violin plots

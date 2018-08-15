@@ -5,6 +5,7 @@
 * Distributions, means, and variances: probability
 * Data as samples from distributions: statistics
 * Ask students to introduce their own data sets
+* Solicit suggestions for questions that they would like to address using their data sets
 
 # Friday: Visualizing data in ggplot2 (SA)
 

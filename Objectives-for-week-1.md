@@ -1,6 +1,7 @@
 # Wednesday: Goals and mechanics of the class (DK)
+Reading: Chapter 1 of Hadley and Wickham
 
-* Explain the goals and logistics
+* Logistics and goals of the course
 * Review of sample spaces and random variables
 * Distributions, means, and variances: probability
 * Data as samples from distributions: statistics

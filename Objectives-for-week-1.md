@@ -9,6 +9,7 @@
 * Solicit suggestions for questions that they would like to address using their data sets
 
 # Friday: Visualizing data in ggplot2 (SA)
+Reading: Chapter 3 of Hadley and Wickham
 
 * why tidyverse? organization of data and the meaning of "tidy"
 * reading data into tibbles

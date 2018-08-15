@@ -3,6 +3,7 @@
 * basics of hypothesis testing 
 
 Null hypothesis can be true or false, test can reject (positive) or not reject (negative)
+
 Example: comparison of the means of two data sets, comparison of the proportions in two data sets
 * types of errors, ROC curves
 

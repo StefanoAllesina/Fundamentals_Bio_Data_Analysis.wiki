@@ -38,6 +38,18 @@
    * wrangling using `dplyr` and `tidyr`
    * gathering results of stats using `broom`
 1. Students present their questions (DK)
+1. Linear models (SA)
+   * linear regression
+   * assumptions of linear regression
+   * transformation of data
+   * generalized linear models
+   * logit, probit
+   * Poisson, Negative binomial regressions
+   * zero-inflated and zero-hurdle models
+1. Recognizing when the fit is garbage
+   * question assumptions
+   * simpler, alternative models
+   * overfitting
 1. Model fitting and likelihood (DK)
    * what is a likelihood?
    * what do we mean by fitting data?
@@ -55,18 +67,6 @@
    * and other Bayesian ways of performing model selection
 1. Application of this (DK) NOTE: if relevant
    * as before
-1. Linear models (SA)
-   * linear regression
-   * assumptions of linear regression
-   * transformation of data
-   * generalized linear models
-   * logit, probit
-   * Poisson, Negative binomial regressions
-   * zero-inflated and zero-hurdle models
-1. Recognizing when the fit is garbage
-   * question assumptions
-   * simpler, alternative models
-   * overfitting
 1. Dimensionality reduction
    * PCA
    * MDS

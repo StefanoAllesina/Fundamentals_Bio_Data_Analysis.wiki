@@ -1,4 +1,5 @@
 # Tentative plan for the class
+Before class: R tutorial (DONE)
 
 1. Goals and mechanics of the class (DK)
    * goals of the class
@@ -6,7 +7,7 @@
    * probability $\neq$ statistics
    * homework/office hours/etc.
    * working on your own data; final paper/project
-1. Visualizing data in `ggplot2` (SA)
+1. Visualizing data in `ggplot2` (SA, DONE)
    * intro to `tidyverse`
    * reading data into R (possibly, from the web)
    * visualize data from different papers
@@ -14,7 +15,6 @@
       - histograms and density
       - scatterplots
       - boxplots/violin plots
-      - if time allows, heatmaps 
 1. Distributions (DK)
    * classification (discrete/continuous, finite/infinite support, uni/multivariate)
    * important distributions (Bernoulli, binomial, uniform/beta, exponential, normal, Poisson, negative binomial, ...)

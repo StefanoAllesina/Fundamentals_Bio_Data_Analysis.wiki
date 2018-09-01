@@ -1,5 +1,5 @@
 # Tentative plan for the class
-Before class: R tutorial (DONE)
+Before class: R tutorial (SA, DONE)
 
 1. Goals and mechanics of the class (DK)
    * goals of the class

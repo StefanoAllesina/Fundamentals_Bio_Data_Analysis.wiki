@@ -34,7 +34,7 @@ Before class: R tutorial (SA, DONE)
    * simulating bent coin
    * probability of incorrect inference
    * Bonferroni? q-values?
-1. `dplyr` and data wrangling (SA)
+1. `dplyr` and data wrangling (SA, ALMOST FINISHED)
    * wrangling using `dplyr` and `tidyr`
    * gathering results of stats using `broom`
 1. Students present their questions (DK)

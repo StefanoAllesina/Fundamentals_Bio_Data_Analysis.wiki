@@ -7,7 +7,7 @@ Before class: R tutorial (SA, DONE)
    * probability $\neq$ statistics
    * homework/office hours/etc.
    * working on your own data; final paper/project
-1. Visualizing data in `ggplot2` (SA, DONE)
+1. Visualizing data in `ggplot2` (SA, DONE, Zach will teach this)
    * intro to `tidyverse`
    * reading data into R (possibly, from the web)
    * visualize data from different papers
@@ -20,7 +20,7 @@ Before class: R tutorial (SA, DONE)
    * important distributions (Bernoulli, binomial, uniform/beta, exponential, normal, Poisson, negative binomial, ...)
    * drawing random numbers in `R`
    * comparing data to distributions
-1. Distributions of real biological data (SA)
+1. Distributions of real biological data (SA, started)
    * take data from actual papers, plot empirical distributions
    * overlay analytical functions to histograms
    * testing of distributions in `R`
@@ -34,22 +34,25 @@ Before class: R tutorial (SA, DONE)
    * simulating bent coin
    * probability of incorrect inference
    * Bonferroni? q-values?
-1. `dplyr` and data wrangling (SA, ALMOST FINISHED)
+1. `dplyr` and data wrangling (SA, almost finished)
    * wrangling using `dplyr` and `tidyr`
    * gathering results of stats using `broom`
 1. Students present their questions (DK)
-1. Linear models (SA)
+1. Linear models (SA, DONE)
    * linear regression
    * assumptions of linear regression
    * transformation of data
-   * generalized linear models
-   * logit, probit
-   * Poisson, Negative binomial regressions
-   * zero-inflated and zero-hurdle models
 1. Recognizing when the fit is garbage
    * question assumptions
    * simpler, alternative models
    * overfitting
+1. Generalized linear models
+   * generalized linear models
+   * logit, probit
+   * Poisson, Negative binomial regressions
+   * zero-inflated and zero-hurdle models
+1. Play with generalized linear models
+   * todo
 1. Model fitting and likelihood (DK)
    * what is a likelihood?
    * what do we mean by fitting data?
@@ -63,10 +66,6 @@ Before class: R tutorial (SA, DONE)
    * cross-validation
 1. Application to data (DK)
    * examples of model selection from literature
-1. Marginal likelihood (SA) NOTE: if relevant
-   * and other Bayesian ways of performing model selection
-1. Application of this (DK) NOTE: if relevant
-   * as before
 1. Dimensionality reduction
    * PCA
    * MDS
